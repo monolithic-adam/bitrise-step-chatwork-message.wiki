@@ -6,8 +6,8 @@
 3. Add the step version tag to your Step’s repository.
 4. Add the Step to your forked StepLib repository:
 `$ bitrise share create --tag [step-version-tag] --git [step-git-uri].git --stepid [step-id]`
-4a. Optionally, perform a complete health check on your forked StepLib:
+5. Optionally, perform a complete health check on your forked StepLib:
 `$ bitrise audit -c https://github.com/[your-username]/bitrise-steplib.git`
-5. Create a Pull Request in the original StepLib repository.
+6. Create a Pull Request in the original StepLib repository.
 
 Credit to the [Bitrise Create Your Step page](https://devcenter.bitrise.io/contributors/create-your-own-step/)
